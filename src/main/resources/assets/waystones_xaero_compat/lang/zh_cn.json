@@ -1,0 +1,13 @@
+{
+  "config.waystones_xaero_compat.category.sync": "同步",
+  "config.waystones_xaero_compat.sync.waypoint_y_offset": "路径点Y轴偏移",
+  "config.waystones_xaero_compat.sync.waypoint_y_offset.tooltip": "应用到生成的 Xaero 路径点的垂直偏移。",
+  "config.waystones_xaero_compat.sync.full_save_cooldown_seconds": "全量保存冷却秒数",
+  "config.waystones_xaero_compat.sync.full_save_cooldown_seconds.tooltip": "普通同步期间，两次 Xaero saveAllWorlds 全量保存之间的最小间隔秒数。",
+  "config.waystones_xaero_compat.sync.full_save_only_on_dimension_switch_and_logout": "仅在切换维度和退出存档时全量保存",
+  "config.waystones_xaero_compat.sync.full_save_only_on_dimension_switch_and_logout.tooltip": "启用后，仅在玩家切换维度或退出存档时执行 saveAllWorlds 全量保存。",
+  "config.waystones_xaero_compat.sync.crash_protection_auto_flush_seconds": "崩溃保护自动刷新秒数",
+  "config.waystones_xaero_compat.sync.crash_protection_auto_flush_seconds.tooltip": "崩溃保护的自动保存间隔（秒）。设为0可禁用周期性强制 saveAllWorlds。",
+  "config.waystones_xaero_compat.sync.auto_deletion_enabled": "启用自动删除",
+  "config.waystones_xaero_compat.sync.auto_deletion_enabled.tooltip": "启用后，当玩家破坏石碑时会自动删除对应的 Xaero 路径点。"
+}

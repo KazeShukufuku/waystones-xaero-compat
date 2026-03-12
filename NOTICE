@@ -1,0 +1,25 @@
+Waystones Xaero Compat is an independent compatibility addon.
+
+Project license:
+- This repository is licensed under MIT (see LICENSE).
+
+Third-party dependencies used for compile/runtime integration:
+- Waystones (modId: waystones)
+	- Upstream: https://github.com/TwelveIterationMods/Waystones
+	- Declared in packaged metadata (mods.toml): All rights reserved
+- Balm (modId: balm)
+	- Upstream: https://www.curseforge.com/minecraft/mc-mods/balm
+	- Declared in packaged metadata (mods.toml): All rights reserved
+- Xaero's Minimap (modId: xaerominimap)
+	- Upstream page: https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap
+	- Declared in packaged metadata (mods.toml): All Rights Reserved
+- Xaero's World Map (modId: xaeroworldmap)
+	- Upstream page: https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map
+	- Declared in packaged metadata (mods.toml): All Rights Reserved
+- Minecraft Forge
+	- Upstream: https://github.com/MinecraftForge/MinecraftForge
+
+Compliance notes:
+- This repository does not redistribute third-party mod jars.
+- Users must obtain dependencies from official distribution channels and comply with each upstream license/terms.
+- This project only integrates with upstream public APIs/runtime behavior and does not copy upstream source code.

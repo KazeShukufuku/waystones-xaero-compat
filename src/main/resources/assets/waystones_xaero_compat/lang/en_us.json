@@ -1,0 +1,13 @@
+{
+  "config.waystones_xaero_compat.category.sync": "Sync",
+  "config.waystones_xaero_compat.sync.waypoint_y_offset": "Waypoint Y Offset",
+  "config.waystones_xaero_compat.sync.waypoint_y_offset.tooltip": "Vertical offset applied to generated Xaero waypoints.",
+  "config.waystones_xaero_compat.sync.full_save_cooldown_seconds": "Full Save Cooldown Seconds",
+  "config.waystones_xaero_compat.sync.full_save_cooldown_seconds.tooltip": "Minimum seconds between full Xaero saveAllWorlds flushes during normal sync.",
+  "config.waystones_xaero_compat.sync.full_save_only_on_dimension_switch_and_logout": "Full Save Only On Dimension Switch And Logout",
+  "config.waystones_xaero_compat.sync.full_save_only_on_dimension_switch_and_logout.tooltip": "If true, full saveAllWorlds runs only when switching dimensions or leaving the world.",
+  "config.waystones_xaero_compat.sync.crash_protection_auto_flush_seconds": "Crash Protection Auto Flush Seconds",
+  "config.waystones_xaero_compat.sync.crash_protection_auto_flush_seconds.tooltip": "Crash-protection autosave interval in seconds. 0 disables periodic forced saveAllWorlds.",
+  "config.waystones_xaero_compat.sync.auto_deletion_enabled": "Auto Deletion Enabled",
+  "config.waystones_xaero_compat.sync.auto_deletion_enabled.tooltip": "If true, Xaero waypoints are automatically removed when a player break event confirms a waystone was destroyed."
+}
